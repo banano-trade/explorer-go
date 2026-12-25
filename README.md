@@ -15,7 +15,7 @@ QR payment codes, share images, personal labels, keyboard shortcuts, light and d
     ./banano-explorer -node http://[::1]:7072 -ws ws://[::1]:7079 -state ./data/state
 
 Flags (`-h` for all): `-listen` (default 127.0.0.1:9990), `-public-url` (for share links), `-fiat=false`
-to skip the CoinGecko price lookup, `-known DIR` to use your own known-accounts list,
+to skip the price lookup (prices.banano.trade, with exchange rates from CoinGecko), `-known DIR` to use your own known-accounts list,
 `-import-uptime DIR` to import spyglass-api rep uptime history once.
 
 The node needs RPC and websocket enabled. The explorer only calls read-only RPC actions.

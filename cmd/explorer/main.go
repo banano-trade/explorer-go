@@ -39,7 +39,7 @@ func main() {
 	knownDir := flag.String("known", "", "directory with known-account JSON files (default: the list built in)")
 	wsURL := flag.String("ws", "ws://[::1]:7079", "Banano node websocket URL (empty to disable the live feed)")
 	importUptime := flag.String("import-uptime", "", "one-time: import spyglass-api rep-uptime files from this directory into -state, then exit")
-	fiat := flag.Bool("fiat", true, "show fiat prices (fetched from CoinGecko every 10 minutes; off = the node is the only data source)")
+	fiat := flag.Bool("fiat", true, "show fiat prices (BAN price from prices.banano.trade, exchange rates from CoinGecko, every 15 minutes; off = the node is the only data source)")
 	publicURL := flag.String("public-url", "", "public origin for share links and images, e.g. https://explorer.banano.trade")
 	ownReps := flag.String("own-reps", "", "comma-separated representatives that vote from this node (they get its local telemetry)")
 	stateDir := flag.String("state", "data/state", "directory for files the explorer writes")
